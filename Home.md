@@ -4,7 +4,7 @@
 fs 모듈을 이용해서 입출력하는 방법 필요.  
 https://webruden.tistory.com/947  
 /dev/stdin 경로로 입력이 들어옴.  
-## 2일차 20057번 마법사 상어와 토네이도  
+## 2일차 2738번 행렬 덧셈
 https://abangpa1ace.tistory.com/56  
 https://codingdog.tistory.com/entry/%ED%8C%8C%EC%9D%B4%EC%8D%AC-split-%EA%B5%AC%EB%B6%84%EC%9E%90-%EC%97%AC%EB%9F%AC%EA%B0%9C-%EC%9E%88%EC%9D%84-%EB%95%8C-%EC%9E%98-%EB%B6%84%EB%A6%AC%ED%95%B4-%EB%B4%85%EC%8B%9C%EB%8B%A4  
 https://kyungw00k.dev/2009/12/30/javascript%EC%97%90%EC%84%9C-split%EA%B3%BC-join%EC%9C%BC%EB%A1%9C-%EA%B0%9C%ED%96%89%EB%AC%B8%EC%9E%90-%EB%8B%A4%EB%A3%A8%EA%B8%B0/
