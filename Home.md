@@ -10,5 +10,5 @@ https://codingdog.tistory.com/entry/%ED%8C%8C%EC%9D%B4%EC%8D%AC-split-%EA%B5%AC%
 https://kyungw00k.dev/2009/12/30/javascript%EC%97%90%EC%84%9C-split%EA%B3%BC-join%EC%9C%BC%EB%A1%9C-%EA%B0%9C%ED%96%89%EB%AC%B8%EC%9E%90-%EB%8B%A4%EB%A3%A8%EA%B8%B0/  
 Javascript로 하려다가 C언어로 바꿈.  
 ## 3일차
-https://covenant.tistory.com/224
+https://covenant.tistory.com/224  
 위 티스토리를 참고하여 공부해보기로 함.
