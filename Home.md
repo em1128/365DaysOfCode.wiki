@@ -11,4 +11,6 @@ https://kyungw00k.dev/2009/12/30/javascript%EC%97%90%EC%84%9C-split%EA%B3%BC-joi
 Javascript로 하려다가 C언어로 바꿈.  
 ## 3일차
 https://covenant.tistory.com/224  
-위 티스토리를 참고하여 공부해보기로 함.
+위 티스토리를 참고하여 공부해보기로 함.  
+python3와 pypy3의 차이 https://www.acmicpc.net/board/view/35605  
+
