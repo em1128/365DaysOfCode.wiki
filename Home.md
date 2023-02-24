@@ -13,4 +13,6 @@ Javascript로 하려다가 C언어로 바꿈.
 https://covenant.tistory.com/224  
 위 티스토리를 참고하여 공부해보기로 함.  
 python3와 pypy3의 차이 https://www.acmicpc.net/board/view/35605  
+map함수로 list의 타입을 재정의 https://dojang.io/mod/page/view.php?id=2286  
+
 
