@@ -15,6 +15,7 @@ https://covenant.tistory.com/224
 python3와 pypy3의 차이 https://www.acmicpc.net/board/view/35605  
 map함수로 list의 타입을 재정의 https://dojang.io/mod/page/view.php?id=2286  
 format 방식 출력 https://wikidocs.net/20403  
-list comprehension https://www.w3schools.com/python/python_lists_comprehension.asp  
+list에 for문 넣기(list comprehension) https://www.w3schools.com/python/python_lists_comprehension.asp  
+range 함수 https://codechacha.com/ko/python-range/#4-rangestart-end--1--4-%EC%88%AB%EC%9E%90-%EB%A6%AC%EC%8A%A4%ED%8A%B8  
 
 
