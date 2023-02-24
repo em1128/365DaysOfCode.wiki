@@ -17,5 +17,6 @@ map함수로 list의 타입을 재정의 https://dojang.io/mod/page/view.php?id=
 format 방식 출력 https://wikidocs.net/20403  
 list에 for문 넣기(list comprehension) https://www.w3schools.com/python/python_lists_comprehension.asp  
 range 함수 https://codechacha.com/ko/python-range/#4-rangestart-end--1--4-%EC%88%AB%EC%9E%90-%EB%A6%AC%EC%8A%A4%ED%8A%B8  
+python 입출력 가속 https://velog.io/@yeseolee/Python-%ED%8C%8C%EC%9D%B4%EC%8D%AC-%EC%9E%85%EB%A0%A5-%EC%A0%95%EB%A6%ACsys.stdin.readline  
 
 
