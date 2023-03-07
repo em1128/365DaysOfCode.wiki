@@ -20,6 +20,6 @@ range 함수 https://codechacha.com/ko/python-range/#4-rangestart-end--1--4-%EC%
 python 입출력 가속 https://velog.io/@yeseolee/Python-%ED%8C%8C%EC%9D%B4%EC%8D%AC-%EC%9E%85%EB%A0%A5-%EC%A0%95%EB%A6%ACsys.stdin.readline  
 ## 4일차 수업예제 행렬 돌리기
 행렬을 시계방향으로 90도 돌리기
-numpy 이용해보기
+numpy 이용해보기  
 https://cs231n.github.io/python-numpy-tutorial/
 
